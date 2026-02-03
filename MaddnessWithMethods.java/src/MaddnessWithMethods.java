@@ -5,7 +5,7 @@ public class MaddnessWithMethods {
     public static void main(String[] args) {
         System.out.println("Enter the first integer");
         int a = getAnIntFromTheUser();
-        System.out.println("Enter the first integer");
+        System.out.println("Enter the second integer");
         int b = getAnIntFromTheUser();
         compareTwoInts(a,b);
         int sum = sumTwoInts(a,b);
