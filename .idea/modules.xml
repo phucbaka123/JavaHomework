@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Animal/Animal.iml" filepath="$PROJECT_DIR$/Animal/Animal.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BankAccount/BankAccount.iml" filepath="$PROJECT_DIR$/BankAccount/BankAccount.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Class_Tutorial/Class_Tutorial.iml" filepath="$PROJECT_DIR$/Class_Tutorial/Class_Tutorial.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/IdeaProjects.iml" filepath="$PROJECT_DIR$/.idea/IdeaProjects.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laptop/Laptop.iml" filepath="$PROJECT_DIR$/Laptop/Laptop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LargestOfThree/LargestOfThree.iml" filepath="$PROJECT_DIR$/LargestOfThree/LargestOfThree.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MaddnessWithMethods.java/MaddnessWithMethods.java.iml" filepath="$PROJECT_DIR$/MaddnessWithMethods.java/MaddnessWithMethods.java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Package_1/Package_1.iml" filepath="$PROJECT_DIR$/Package_1/Package_1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Reverse_String.java/Reverse_String.java.iml" filepath="$PROJECT_DIR$/Reverse_String.java/Reverse_String.java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Zoo/Zoo.iml" filepath="$PROJECT_DIR$/Zoo/Zoo.iml" />
+    </modules>
+  </component>
+</project>

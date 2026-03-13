@@ -1,0 +1,16 @@
+Hy01;  Nne; 4 years old; born in spring; tan color; female; 70 pounds; from Friguia; Tunisia.
+Hy01;  Lou; 12 years old; born in fall; brown color; male; 150 pounds; from Friguia; Tunisia.
+Hy01;  Lou; 4 years old; born in spring; black color; male; 120 pounds; from Friguia; Tunisia.
+Hy01;  Lou; 8 years old; unknown birth season; black and tan striped color; female; 105 pounds; from Friguia; Tunisia.
+Li01;  Drooper; 6 years old; born in spring; tan color; female; 300 pounds; from Zanzibar; Tanzania.
+Li02;  Kimba; 12 years old; born in winter; dark tan color; female; 375 pounds; from KopeLion; Tanzania.
+Li03;  King; 22 years old; born in fall; golden color; male; 450 pounds; from Zanzibar; Tanzania.
+Li04;  Kimba; 4 years old; born in spring; tan and brown color; female; 275 pounds; from KopeLion; Tanzania.
+Ti01;  Rayas; 2 years old; born in spring; gold and tan stripes color; male; 270 pounds; from Dhaka; Bangladesh.
+Ti02;  Cosimia; 4 years old; born in spring; black stripes color; female; 400 pounds; from Dhaka; Bangladesh.
+Ti03;  Rajah; 18 years old; born in fall; gold and tan color; male; 300 pounds; from Bardia; Nepal.
+Ti04;  Dave; 3 years old; born in spring; black stripes color; female; 285 pounds; from Bardia; Nepal.
+Be01;  Bert; 7 years old; born in spring; brown color; male; 320 pounds; from Alaska; Alaska.
+Be02;  Paddington; 25 years old; born in spring; black color; female; 425 pounds; from Woodland; Washington .
+Be03;  Rupert; 4 years old; born in fall; black color; female; 355 pounds; from Woodland; Washington .
+Be04;  Bungle; 4 years old; born in spring; brown color; male; 405 pounds; from Alaska; Alaska.
