@@ -1,6 +1,8 @@
 package Animal;
 import java.util.Scanner;
 import java.util.HashMap;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 public class Animal {
     protected String name;
@@ -60,10 +62,10 @@ public class Animal {
     public String Information(){
         if(birth_season == "unknown"){
             return "; " + name + "; " + age + " years old; unknown birth season" + "; " + color + "; "
-                    + gender + "; " + weight + " pounds; from " + park + "; " + country + ".";
+                    + gender + "; " + weight + " pounds; from " + park + "; " + country + ".\n";
         }
         return "; " + name + "; " + age + " years old; born in " + birth_season + "; " + color + "; "
-                + gender + "; " + weight + " pounds; from " + park + "; " + country + ".";
+                + gender + "; " + weight + " pounds; from " + park + "; " + country + ".\n";
     }
 
 
@@ -76,6 +78,60 @@ public class Animal {
     public void setSpecies(String newspecies){
         species = newspecies;
     }
+    public static Animal parseAnimal(String line, String name, String laugh){
+        String[] parts = line.split(", ");
 
+        int age = 0;
+        String species = "";
+        String gender = "";
+        String park = "";
+        String country = "";
+        String color = "";
+        String birth_season = "";
 
+        int weight = 0;
+
+        Pattern age_gender = Pattern.compile("(\\d+)\\s+year old\\s+(male|female)\\s+(\\w+)");
+        Matcher part1 = age_gender.matcher(parts[0].trim());
+        if (part1.find()){
+            age = Integer.parseInt(part1.group(1));
+            gender = part1.group(2);
+            species = part1.group(3);
+        }
+
+        Pattern season = Pattern.compile("born in\\s+(\\w+)");
+        Matcher part2 = season.matcher(parts[1].trim());
+        if (part2.find()){
+            birth_season = part2.group(1);
+        }
+        else{
+            birth_season = "unknown";
+        }
+
+        Pattern Color = Pattern.compile("(.+?)\\s+color");
+        Matcher part3 = Color.matcher(parts[2].trim());
+        if(part3.find()){
+            color = part3.group(0);
+        }
+
+        Pattern Weight = Pattern.compile("(\\d+)\\s+pounds");
+        Matcher part4 = Weight.matcher(parts[3].trim());
+        if(part4.find()){
+            weight = Integer.parseInt(part4.group(1));
+        }
+
+        Pattern Park = Pattern.compile("from+\\s+(\\w+)+(\\w+)");
+        Matcher part5 = Park.matcher(parts[4].trim());
+        if(part5.find()){
+            park = part5.group(1) + part5.group(2);
+        }
+
+        country = parts[5];
+
+        Animal a = new Animal(name, age, weight, species, gender, birth_season, color,
+                park, country, laugh);
+
+        return a;
+
+    }
 }

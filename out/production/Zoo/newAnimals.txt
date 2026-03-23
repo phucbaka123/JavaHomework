@@ -1,16 +1,40 @@
-Hy01;  Banzai; 4 years old; born in spring; tan color; female; 70 pounds; from Friguia; Tunisia.
-Hy01;  Banzai; 12 years old; born in fall; brown color; male; 150 pounds; from Friguia; Tunisia.
-Hy01;  Banzai; 4 years old; born in spring; black color; male; 120 pounds; from Friguia; Tunisia.
-Hy01;  Banzai; 8 years old; unknown birth season; black and tan striped color; female; 105 pounds; from Friguia; Tunisia.
-Li01;  Mufasa; 6 years old; born in spring; tan color; female; 300 pounds; from Zanzibar; Tanzania.
-Li02;  Mufasa; 12 years old; born in winter; dark tan color; female; 375 pounds; from KopeLion; Tanzania.
-Li03;  Mufasa; 22 years old; born in fall; golden color; male; 450 pounds; from Zanzibar; Tanzania.
-Li04;  Mufasa; 4 years old; born in spring; tan and brown color; female; 275 pounds; from KopeLion; Tanzania.
-Ti01;  Tigger; 2 years old; born in spring; gold and tan stripes color; male; 270 pounds; from Dhaka; Bangladesh.
-Ti02;  Tigger; 4 years old; born in spring; black stripes color; female; 400 pounds; from Dhaka; Bangladesh.
-Ti03;  Tigger; 18 years old; born in fall; gold and tan color; male; 300 pounds; from Bardia; Nepal.
-Ti04;  Tigger; 3 years old; born in spring; black stripes color; female; 285 pounds; from Bardia; Nepal.
-Be01;  Smokey; 7 years old; born in spring; brown color; male; 320 pounds; from Alaska; Alaska.
-Be02;  Smokey; 25 years old; born in spring; black color; female; 425 pounds; from Woodland; Washington .
-Be03;  Smokey; 4 years old; born in fall; black color; female; 355 pounds; from Woodland; Washington .
-Be04;  Smokey; 4 years old; born in spring; brown color; male; 405 pounds; from Alaska; Alaska.
+Lion habitat:
+Li01;  King; 6 years old; born in spring; tan color; female; 300 pounds; from Zanzibar; Tanzania.
+Pride size: 11; mane length: 4.283798889955576; role: female; hunting success rate: 23.88151968936963.
+Li02;  Kiara; 12 years old; born in winter; dark tan color; female; 375 pounds; from KopeLion; Tanzania.
+Pride size: 2; mane length: 9.391039563458444; role: female; hunting success rate: 70.59054181244731.
+Li03;  Samson; 22 years old; born in fall; golden color; male; 450 pounds; from Zanzibar; Tanzania.
+Pride size: 5; mane length: 5.442700206703175; role: male; hunting success rate: 15.230165891353462.
+Li04;  Kimba; 4 years old; born in spring; tan and brown color; female; 275 pounds; from KopeLion; Tanzania.
+Pride size: 3; mane length: 9.13850179140018; role: female; hunting success rate: 10.911706695666762.
+
+Hyena habitat:
+Hy01;  Prince Nevarah; 4 years old; born in spring; tan color; female; 70 pounds; from Friguia; Tunisia.
+Scavenging efficiency: 0; Clan size: 0; Bite force: 0.0; Cooperation level: 0.
+Hy02;  Kamari; 12 years old; born in fall; brown color; male; 150 pounds; from Friguia; Tunisia.
+Scavenging efficiency: 0; Clan size: 0; Bite force: 0.0; Cooperation level: 0.
+Hy03;  Wema; 4 years old; born in spring; black color; male; 120 pounds; from Friguia; Tunisia.
+Scavenging efficiency: 0; Clan size: 0; Bite force: 0.0; Cooperation level: 0.
+Hy04;  Lou; 8 years old; unknown birth season; black and tan striped color; female; 105 pounds; from Friguia; Tunisia.
+Scavenging efficiency: 0; Clan size: 0; Bite force: 0.0; Cooperation level: 0.
+
+Bear habitat:
+Be01;  Winnie the Pooh; 7 years old; born in spring; brown color; male; 320 pounds; from Alaska; Alaska.
+Hibernate duration: 0; Claw length: 0.0; Salmon hunting skill: 0; Winter activity: LOW.
+Be02;  Bungle; 25 years old; born in spring; black color; female; 425 pounds; from Woodland; Washington .
+Hibernate duration: 0; Claw length: 0.0; Salmon hunting skill: 0; Winter activity: LOW.
+Be03;  Paddington; 4 years old; born in fall; black color; female; 355 pounds; from Woodland; Washington .
+Hibernate duration: 0; Claw length: 0.0; Salmon hunting skill: 0; Winter activity: LOW.
+Be04;  Snuggles; 4 years old; born in spring; brown color; male; 405 pounds; from Alaska; Alaska.
+Hibernate duration: 0; Claw length: 0.0; Salmon hunting skill: 0; Winter activity: LOW.
+
+Tiger habitat:
+Ti01;  Rayas; 2 years old; born in spring; gold and tan stripes color; male; 270 pounds; from Dhaka; Bangladesh.
+Stealth level: 0; Stripe count: 0; Territory range: 0.0; Ambush success rate: 0.0.
+Ti02;  Cuddles; 4 years old; born in spring; black stripes color; female; 400 pounds; from Dhaka; Bangladesh.
+Stealth level: 0; Stripe count: 0; Territory range: 0.0; Ambush success rate: 0.0.
+Ti03;  Rajah; 18 years old; born in fall; gold and tan color; male; 300 pounds; from Bardia; Nepal.
+Stealth level: 0; Stripe count: 0; Territory range: 0.0; Ambush success rate: 0.0.
+Ti04;  Rayas; 3 years old; born in spring; black stripes color; female; 285 pounds; from Bardia; Nepal.
+Stealth level: 0; Stripe count: 0; Territory range: 0.0; Ambush success rate: 0.0.
+
